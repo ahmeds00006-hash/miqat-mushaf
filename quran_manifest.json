@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-10",
+  "editions": [
+    {
+      "id": "m0_madinah_hafs",
+      "riwaya": "hafs",
+      "riwaya_name_ar": "حفص عن عاصم",
+      "title_ar": "مصحف المدينة المنورة (شفاف متوافق مع الثيمات)",
+      "subtitle_ar": "٦٠٤ صفحة شفافة عالية الوضوح — متوافقة مع الوضع الليلي وخلفيات القراءة",
+      "version": 1,
+      "updated_at": "2026-12-10",
+      "pages_count": 604,
+      "size_bytes": 102908150,
+      "sha256": "d8d1b055fe43bf56ed97e908c7810c163fe4c664ea9daa7aa134de7ea1b7040a",
+      "package_mode": "zip",
+      "zip_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/v1/m0_madinah_hafs_pages.zip",
+      "base_url": "",
+      "page_ext": "png",
+      "ayainfo_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/v1/m0_ayainfo.db",
+      "ayainfo_sha256": "759596245bd0d2e30a2b824e5c3e6c47877dce78508acf11f7e58932f93bcd03",
+      "has_transparent_bg": true,
+      "aspect_ratio": 0.6439,
+      "is_default": true
+    }
+  ],
+  "tafsirs": [
+    {
+      "id": "tafsir_muyassar",
+      "category": "tafsir",
+      "riwaya_compat": "all",
+      "title_ar": "التفسير الميسّر",
+      "author": "نخبة من العلماء — مجمع الملك فهد",
+      "edition_info": "الإصدار الرقمي المعتمد (SQLite)",
+      "version": 1,
+      "updated_at": "2026-12-10",
+      "size_bytes": 6004736,
+      "sha256": "c08c737824bdafc5067820ae85aa8977839b560aefe3dbf5985de21d2ec1e8c2",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/v1/tafsir_muyassar.db",
+      "format": "sqlite"
+    }
+  ],
+  "reciters": []
+}
