@@ -201,11 +201,11 @@
       "title_ar": "الجلالين",
       "author": "جلال الدين المحلي وجلال الدين السيوطي",
       "edition_info": "الإصدار الرقمي المعتمد (SQLite)",
-      "version": 2,
+      "version": 3,
       "updated_at": "2026-12-12",
       "size_bytes": 2174976,
-      "sha256": "cec35da3b979181cb7232c43d476f7b1b3d16730422d16d755fbf972c097e1d9",
-      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/tafsir_jalalayn_arabic.db",
+      "sha256": "d520b852942f72f34aeffec41fbba3a64b063540d4c8c2c31155bbf4b03e60da",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsir-jalalayn-v3/tafsir_jalalayn_arabic.db",
       "format": "sqlite"
     },
     {
