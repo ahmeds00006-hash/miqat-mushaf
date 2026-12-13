@@ -77,9 +77,9 @@
       "edition_info": "الإصدار الرقمي المعتمد (SQLite)",
       "version": 2,
       "updated_at": "2026-12-12",
-      "size_bytes": 2994176,
-      "sha256": "5c7ca4deda0f6b9791a165d610afff7ed662039b13e7e17cc6fc832315fde29e",
-      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/v1/tafsir_muyassar.db",
+      "size_bytes": 6004736,
+      "sha256": "b2f38928b90f4e99d1fa2508320ba14265986bfb5f317b7f52b1f856badde495",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/tafsir_muyassar.db",
       "format": "sqlite"
     },
     {
