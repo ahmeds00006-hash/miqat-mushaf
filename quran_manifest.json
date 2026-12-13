@@ -75,10 +75,10 @@
       "title_ar": "التفسير الميسّر",
       "author": "نخبة من العلماء — مجمع الملك فهد",
       "edition_info": "الإصدار الرقمي المعتمد (SQLite)",
-      "version": 3,
+      "version": 4,
       "updated_at": "2026-12-13",
       "size_bytes": 6004736,
-      "sha256": "b2f38928b90f4e99d1fa2508320ba14265986bfb5f317b7f52b1f856badde495",
+      "sha256": "51dd46f07d7ff08ad1ef28ab8e7db46c1b932d3c3ba4e6bc9812d02a987c30b4",
       "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/tafsir_muyassar.db",
       "format": "sqlite"
     },
