@@ -1410,9 +1410,9 @@
       "id": "mustafa_ismail",
       "name_ar": "مصطفى إسماعيل",
       "riwaya": "hafs",
-      "style": "مرتل (آية بآية)",
-      "mode": "ayah_by_ayah",
-      "base_url": "https://everyayah.com/data/Mustafa_Ismail_48kbps/{sura}{aya}.mp3",
+      "style": "مرتل (سورة كاملة)",
+      "mode": "sura_gapless",
+      "base_url": "https://github.com/ahmeds00006-hash/miqat-recitations/releases/download/recitations-v1/mustafa-ismail-{sura}.mp3",
       "timing_url": "",
       "size_bytes": 0
     },
