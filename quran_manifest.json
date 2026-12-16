@@ -1315,5 +1315,346 @@
       "format": "sqlite"
     }
   ],
-  "reciters": []
+  "reciters": [
+    {
+      "id": "minshawi_new_murattal",
+      "name_ar": "محمد صديق المنشاوي — المصحف المرتل الجديد (تسجيل ١٩٦٥)",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://cdn.jsdelivr.net/gh/aziz1media/minshawi-new-murattal-128@main/verses/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "abdullah_khalaf_surah",
+      "name_ar": "عبد الله الخلف — المصحف المرتل",
+      "riwaya": "hafs",
+      "style": "مرتل (سورة كاملة)",
+      "mode": "sura_gapless",
+      "base_url": "https://cdn.mp3quran.net/audio/abdullah-khalaf/r1/{sura}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "husary_murattal",
+      "name_ar": "محمود خليل الحصري",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Husary_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "husary_muallim",
+      "name_ar": "محمود خليل الحصري — المصحف المعلم",
+      "riwaya": "hafs",
+      "style": "معلم (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Husary_Muallim_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "husary_mujawwad",
+      "name_ar": "محمود خليل الحصري — المصحف المجود",
+      "riwaya": "hafs",
+      "style": "مجود (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Husary_128kbps_Mujawwad/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "minshawi_old_murattal",
+      "name_ar": "محمد صديق المنشاوي — المصحف المرتل (التسجيل القديم)",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Minshawy_Murattal_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "minshawi_mujawwad",
+      "name_ar": "محمد صديق المنشاوي — المصحف المجود",
+      "riwaya": "hafs",
+      "style": "مجود (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Minshawy_Mujawwad_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "abdulbasit_murattal",
+      "name_ar": "عبد الباسط عبد الصمد",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "abdulbasit_mujawwad",
+      "name_ar": "عبد الباسط عبد الصمد — المصحف المجود",
+      "riwaya": "hafs",
+      "style": "مجود (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdul_Basit_Mujawwad_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "mustafa_ismail",
+      "name_ar": "مصطفى إسماعيل",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Mustafa_Ismail_48kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "banna",
+      "name_ar": "محمود علي البنا",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/mahmoud_ali_al_banna_32kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "ayyub",
+      "name_ar": "محمد أيوب",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Muhammad_Ayyoub_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "basfar",
+      "name_ar": "عبد الله بصفر",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdullah_Basfar_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "budair",
+      "name_ar": "صلاح البدير",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Salah_Al_Budair_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "ali_jaber",
+      "name_ar": "علي جابر",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Ali_Jaber_64kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "jibreel",
+      "name_ar": "محمد جبريل",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Muhammad_Jibreel_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "juhaynee",
+      "name_ar": "عبد الله عواد الجهني",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdullaah_3awwaad_Al-Juhaynee_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "hudhaify",
+      "name_ar": "علي الحذيفي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Hudhaify_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "dussary",
+      "name_ar": "ياسر الدوسري",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "rifai",
+      "name_ar": "هاني الرفاعي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Hani_Rifai_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "sudais",
+      "name_ar": "عبد الرحمن السديس",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdurrahmaan_As-Sudais_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "shaatree",
+      "name_ar": "أبو بكر الشاطري",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "shuraym",
+      "name_ar": "سعود الشريم",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "tablawi",
+      "name_ar": "محمد الطبلاوي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Mohammad_al_Tablaway_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "tunaiji",
+      "name_ar": "خليفة الطنيجي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/khalefa_al_tunaiji_64kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "ajamy",
+      "name_ar": "أحمد بن علي العجمي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/ahmed_ibn_ali_al_ajamy_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "afasy",
+      "name_ar": "مشاري راشد العفاسي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Alafasy_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "ghamdi",
+      "name_ar": "سعد الغامدي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Ghamadi_40kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "qasim",
+      "name_ar": "عبد المحسن القاسم",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Muhsin_Al_Qasim_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "qahtanee",
+      "name_ar": "خالد القحطاني",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Khaalid_Abdullaah_al-Qahtaanee_192kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "qatami",
+      "name_ar": "ناصر القطامي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Nasser_Alqatami_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "matroud",
+      "name_ar": "عبد الله المطرود",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Abdullah_Matroud_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "muaiqly",
+      "name_ar": "ماهر المعيقلي",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/MaherAlMuaiqly128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "neana",
+      "name_ar": "أحمد نعينع",
+      "riwaya": "hafs",
+      "style": "مرتل (آية بآية)",
+      "mode": "ayah_by_ayah",
+      "base_url": "https://everyayah.com/data/Ahmed_Neana_128kbps/{sura}{aya}.mp3",
+      "timing_url": "",
+      "size_bytes": 0
+    }
+  ]
 }
