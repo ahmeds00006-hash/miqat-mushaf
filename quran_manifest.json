@@ -1329,6 +1329,20 @@
       "format": "sqlite"
     },
     {
+      "id": "tadabbur_wa_amal_muasir",
+      "category": "tafsir",
+      "riwaya_compat": "all",
+      "title_ar": "التدبر والعمل المعاصر",
+      "author": "ميقات — تدبر وهدايات وتطبيقات معاصرة",
+      "edition_info": "خمسة محاور لكل آية: وقفة تدبرية، هداية الآية، العمل اليومي، تطبيق في واقعنا المعاصر، وسؤال محاسبة ودعاء",
+      "version": 1,
+      "updated_at": "2026-12-20",
+      "size_bytes": 9334784,
+      "sha256": "5c4519b59a9335b49d3936013c6408ebd61ace8bfe2efe6793cf4156c2b0b94e",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/tadabbur_wa_amal_muasir.db",
+      "format": "sqlite"
+    },
+    {
       "id": "tafsir_taisir_al_qattan",
       "category": "tafsir",
       "riwaya_compat": "all",
