@@ -1318,14 +1318,14 @@
       "id": "rabt_ayat_muyassar",
       "category": "tafsir",
       "riwaya_compat": "all",
-      "title_ar": "ربط الآيات الميسر — مفاتيح المتشابه اللفظي وربط الآية بصفحتها",
+      "title_ar": "ربط الآيات الميسّر",
       "author": "",
-      "edition_info": "قاعدة SQLite: sura, aya, page, text",
+      "edition_info": "مفاتيح البدايات والمتشابهات والحوار المعنوي والبلاغة وخريطة الصفحة وربط السور",
       "version": 1,
       "updated_at": "2026-12-20",
       "size_bytes": 28192768,
       "sha256": "232e341773e40067ce9e4d8524aa0355ae58f45225113afbb8bb424c5ad98fdc",
-      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/rabt_ayat_muyassar.db",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/rabt_al_ayat_al_muyassar.db",
       "format": "sqlite"
     },
     {
