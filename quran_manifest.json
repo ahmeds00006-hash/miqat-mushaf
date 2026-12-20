@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-20",
   "editions": [
     {
       "id": "m0_madinah_hafs",
@@ -1312,6 +1312,20 @@
       "size_bytes": 31498240,
       "sha256": "87fea373f74f36323c469091b83ace060abdc017808bc8b083d2a1df9621cd13",
       "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/nazam_al_durar_al_biqa_i.db",
+      "format": "sqlite"
+    },
+    {
+      "id": "rabt_ayat_muyassar",
+      "category": "tafsir",
+      "riwaya_compat": "all",
+      "title_ar": "ربط الآيات الميسر — مفاتيح المتشابه اللفظي وربط الآية بصفحتها",
+      "author": "",
+      "edition_info": "قاعدة SQLite: sura, aya, page, text",
+      "version": 1,
+      "updated_at": "2026-12-20",
+      "size_bytes": 28192768,
+      "sha256": "232e341773e40067ce9e4d8524aa0355ae58f45225113afbb8bb424c5ad98fdc",
+      "url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/tafsirs-v1/rabt_ayat_muyassar.db",
       "format": "sqlite"
     }
   ],
