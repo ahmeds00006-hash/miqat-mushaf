@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-25",
   "editions": [
     {
       "id": "m0_madinah_hafs",
@@ -904,6 +904,27 @@
       "ayainfo_sha256": "",
       "has_transparent_bg": false,
       "aspect_ratio": 0.7145,
+      "is_default": false
+    },
+    {
+      "id": "m1_hafs_sakt_tayyiba_tajrid",
+      "riwaya": "hafs",
+      "riwaya_name_ar": "حفص عن عاصم",
+      "title_ar": "مصحف حفص بالسكت من طريق الطيبة",
+      "subtitle_ar": "٦٠٤ صفحة — حفص عن عاصم بوجه السكت الخاص من طيبة النشر، طريق التجريد، بالإطار، بدون إحداثيات ولا نص",
+      "version": 1,
+      "updated_at": "2026-12-25",
+      "pages_count": 604,
+      "size_bytes": 139473804,
+      "sha256": "2da938d4887737f09b22d3334a49aceda989ddd1030904059bf96b69b1ec497f",
+      "package_mode": "zip",
+      "zip_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/v2/m1_hafs_sakt_tayyiba_tajrid_pages.zip",
+      "base_url": "",
+      "page_ext": "jpg",
+      "ayainfo_url": "",
+      "ayainfo_sha256": "",
+      "has_transparent_bg": false,
+      "aspect_ratio": 0.7146,
       "is_default": false
     }
   ],
