@@ -966,6 +966,27 @@
    "has_transparent_bg": false,
    "aspect_ratio": 0.6527,
    "is_default": false
+  },
+  {
+   "id": "shamarly_hafs_3c",
+   "riwaya": "hafs",
+   "riwaya_name_ar": "حفص عن عاصم",
+   "title_ar": "مصحف الشمرلي المصري",
+   "subtitle_ar": "٥٢١ صفحة — الطبعة المصرية، ٣ ألوان",
+   "version": 1,
+   "updated_at": "2026-12-26",
+   "pages_count": 521,
+   "size_bytes": 114461729,
+   "sha256": "0f871fc845998fa7afe8b0abee5d5d6576d4e813803e55615fa160af9940fd18",
+   "package_mode": "zip",
+   "zip_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/shamarly-hafs-3c-v2/shamarly_hafs_3c_pages.zip",
+   "base_url": "",
+   "page_ext": "png",
+   "ayainfo_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/shamarly-hafs-3c-v2/shamarly_hafs_3c_ayainfo.db",
+   "ayainfo_sha256": "79910fb167ec9331bf29631956a5457a1cff74e4474fe5db2e2cfbe45d898c78",
+   "has_transparent_bg": false,
+   "aspect_ratio": 0.707,
+   "is_default": false
   }
  ],
  "tafsirs": [
