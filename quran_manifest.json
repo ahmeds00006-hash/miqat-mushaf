@@ -947,6 +947,25 @@
    "has_transparent_bg": false,
    "aspect_ratio": 0.6667,
    "is_default": false
+  },
+  {
+   "id": "warsh_asbahani_misbah",
+   "riwaya": "warsh",
+   "riwaya_name_ar": "ورش عن نافع من طريق الأصبهاني",
+   "title_ar": "ورش من طريق الأصبهاني",
+   "subtitle_ar": "٦٠٤ صفحة، ١٥ سطراً — ملوّن بمواضع خلاف الأصبهاني عن حفص",
+   "version": 1,
+   "updated_at": "2026-12-26",
+   "pages_count": 604,
+   "size_bytes": 91835242,
+   "sha256": "b22f77baf1f4689ce9d955bff2b2150130c67ba9df172ae9fafa3efcbea15a64",
+   "package_mode": "zip",
+   "zip_url": "https://github.com/ahmeds00006-hash/miqat-mushaf/releases/download/warsh-asbahani-v1/warsh_asbahani_pages.zip",
+   "base_url": "",
+   "page_ext": "png",
+   "has_transparent_bg": false,
+   "aspect_ratio": 0.6527,
+   "is_default": false
   }
  ],
  "tafsirs": [
